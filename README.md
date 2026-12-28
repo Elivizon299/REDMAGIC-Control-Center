@@ -2,20 +2,20 @@
   <img src="assets/app-icon.png" width="116" alt="REDMAGIC Control Center">
   <h1>REDMAGIC Control Center</h1>
   <p><b>Game Space на вашем компьютере.</b><br>Статистика игры, мониторинг смартфона и управление его настройками в одной панели Windows.</p>
-  <p><b>Windows 11</b> · <b>Bluetooth / ADB</b> · <b>Rootless Bluetooth</b> · <b>RU / EN</b> · <b>v1.0.1</b></p>
+  <p><b>Windows 11</b> · <b>Bluetooth / ADB</b> · <b>Rootless Bluetooth</b> · <b>ROOT (опционально)</b> · <b>RU / EN</b> · <b>v1.0.5</b></p>
 </div>
 
 > Независимый экспериментальный проект для совместимых смартфонов REDMAGIC. Не является официальным продуктом REDMAGIC или Nubia. Доступен стабильный релиз; исходный код приложения пока не опубликован.
 
 ## 📥 Скачать
 
-[**Скачать v1.0.1 — установщик Windows x64 (рекомендуется)**](https://github.com/Elivizon299/REDMAGIC-Control-Center/releases/download/v1.0.1/REDMAGIC-Control-Center-v1.0.1-setup.exe) — выбор папки, ярлык, удаление через Windows и обновление поверх установленной версии.
+[**Скачать v1.0.5 — установщик Windows x64 (рекомендуется)**](https://github.com/Elivizon299/REDMAGIC-Control-Center/releases/download/v1.0.5/REDMAGIC-Control-Center-v1.0.5-setup.exe) — выбор папки, ярлык, удаление через Windows и обновление поверх установленной версии.
 
-[**Скачать v1.0.1 — Portable ZIP**](https://github.com/Elivizon299/REDMAGIC-Control-Center/releases/download/v1.0.1/REDMAGIC-Control-Center-v1.0.1-portable.zip) — приложение, scrcpy 5.2, ADB и инструкция. Полностью распакуйте архив перед запуском.
+[**Скачать v1.0.5 — Portable ZIP**](https://github.com/Elivizon299/REDMAGIC-Control-Center/releases/download/v1.0.5/REDMAGIC-Control-Center-v1.0.5-portable.zip) — приложение, scrcpy 5.2, ADB и инструкция. Полностью распакуйте архив перед запуском.
 
-[**Скачать v1.0.1 — отдельный EXE**](https://github.com/Elivizon299/REDMAGIC-Control-Center/releases/download/v1.0.1/REDMAGIC-Control-Center-v1.0.1.exe) — для Bluetooth; для ADB нужны соответствующие инструменты.
+[**Скачать v1.0.5 — отдельный EXE**](https://github.com/Elivizon299/REDMAGIC-Control-Center/releases/download/v1.0.5/REDMAGIC-Control-Center-v1.0.5.exe) — для Bluetooth; для ADB нужны соответствующие инструменты.
 
-[Описание релиза и SHA-256 (RU / EN)](https://github.com/Elivizon299/REDMAGIC-Control-Center/releases/tag/v1.0.1). **231/231 офлайн-теста.** Собранный интерфейс и бэкенд прошли самопроверки, чтение RAM подтверждено на NX809J. Обновление с версии 1.0.0 через приложение подтверждено: EXE и установщик совпали с GitHub, настройки сохранены.
+[Описание релиза и SHA-256 (RU / EN)](https://github.com/Elivizon299/REDMAGIC-Control-Center/releases/tag/v1.0.5). **334/334 офлайн-тестов пройдено.** Собранный интерфейс и бэкенд прошли самопроверки. Обновление с версии 1.0.0 до 1.0.1 через приложение ранее подтверждено: EXE и установщик совпали с GitHub, настройки сохранены.
 
 ## 🆕 Что нового в v1.0.1
 
